@@ -35,9 +35,9 @@
 	"hideDisabled": false,
 	"techniques": [
 		{
-			"techniqueID": "T1033",
+			"techniqueID": "T1082",
 			"tactic": "discovery",
-			"color": "#fd8d3c",
+			"color": "#74c476",
 			"comment": "",
 			"enabled": true,
 			"metadata": [],
@@ -45,9 +45,59 @@
 			"showSubtechniques": false
 		},
 		{
-			"techniqueID": "T1082",
-			"tactic": "discovery",
-			"color": "#fd8d3c",
+			"techniqueID": "T1053",
+			"tactic": "execution",
+			"color": "#fc3b3b",
+			"comment": "",
+			"enabled": true,
+			"metadata": [],
+			"links": [],
+			"showSubtechniques": false
+		},
+		{
+			"techniqueID": "T1053",
+			"tactic": "persistence",
+			"color": "#fc3b3b",
+			"comment": "",
+			"enabled": true,
+			"metadata": [],
+			"links": [],
+			"showSubtechniques": false
+		},
+		{
+			"techniqueID": "T1053",
+			"tactic": "privilege-escalation",
+			"color": "#fc3b3b",
+			"comment": "",
+			"enabled": true,
+			"metadata": [],
+			"links": [],
+			"showSubtechniques": true
+		},
+		{
+			"techniqueID": "T1053.005",
+			"tactic": "execution",
+			"color": "#fc3b3b",
+			"comment": "",
+			"enabled": true,
+			"metadata": [],
+			"links": [],
+			"showSubtechniques": false
+		},
+		{
+			"techniqueID": "T1053.005",
+			"tactic": "persistence",
+			"color": "#fc3b3b",
+			"comment": "",
+			"enabled": true,
+			"metadata": [],
+			"links": [],
+			"showSubtechniques": false
+		},
+		{
+			"techniqueID": "T1053.005",
+			"tactic": "privilege-escalation",
+			"color": "#fc3b3b",
 			"comment": "",
 			"enabled": true,
 			"metadata": [],
@@ -57,7 +107,7 @@
 		{
 			"techniqueID": "T1059",
 			"tactic": "execution",
-			"color": "#fce93b",
+			"color": "#fd8d3c",
 			"comment": "",
 			"enabled": true,
 			"metadata": [],
@@ -67,7 +117,7 @@
 		{
 			"techniqueID": "T1059.001",
 			"tactic": "execution",
-			"color": "#fce93b",
+			"color": "#fd8d3c",
 			"comment": "",
 			"enabled": true,
 			"metadata": [],
@@ -77,7 +127,7 @@
 		{
 			"techniqueID": "T1110",
 			"tactic": "credential-access",
-			"color": "#fc3b3b",
+			"color": "#fd8d3c",
 			"comment": "",
 			"enabled": true,
 			"metadata": [],
@@ -87,7 +137,7 @@
 		{
 			"techniqueID": "T1110.001",
 			"tactic": "credential-access",
-			"color": "#fc3b3b",
+			"color": "#fd8d3c",
 			"comment": "",
 			"enabled": true,
 			"metadata": [],
@@ -97,7 +147,7 @@
 		{
 			"techniqueID": "T1136",
 			"tactic": "persistence",
-			"color": "#fc6b6b",
+			"color": "#fc3b3b",
 			"comment": "",
 			"enabled": true,
 			"metadata": [],
@@ -107,7 +157,7 @@
 		{
 			"techniqueID": "T1136.001",
 			"tactic": "persistence",
-			"color": "#fc6b6b",
+			"color": "#fc3b3b",
 			"comment": "",
 			"enabled": true,
 			"metadata": [],
